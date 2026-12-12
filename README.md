@@ -5,7 +5,6 @@ A collection of sanitized case studies from authorized security testing and bug 
 ## Case studies
 
 - **[Authentication Bypass Chain in a Web-Based Sales Platform](#authentication-bypass-chain-in-a-web-based-sales-platform--case-study)** (below) — four chained critical/high findings, all remediated.
-- **[JWT Signature Verification Bypass](case-studies/jwt-signature-verification-bypass.md)** — algorithm-confusion / signature-bypass finding, reported and currently under re-review with the vendor.
 
 ---
 
