@@ -1,3 +1,13 @@
+# Security Research Write-ups — Atef Khaled
+
+A collection of sanitized case studies from authorized security testing and bug bounty work. Target names, domains, and any real identifiers are redacted or replaced with placeholders; each write-up focuses on the vulnerability class and the reasoning behind it, not on reproducing the issue against a live system.
+
+## Case studies
+
+- **[Authentication Bypass Chain in a Web-Based Sales Platform](#authentication-bypass-chain-in-a-web-based-sales-platform--case-study)** (below) — four chained critical/high findings, all remediated.
+
+---
+
 # Authentication Bypass Chain in a Web-Based Sales Platform — Case Study
 
 **Author:** Atef Khaled
